@@ -17,7 +17,7 @@
 View group details and the details of the latest test from the group.
 
 ### Url
-    GET api/v1/group/<id>
+    GET api/v1/groups/<id>
 
 ### Request Body
 
@@ -46,7 +46,7 @@ If successful, will return a JSON representation of the group and the most recen
 Kick off another test for the Group. (The group's default test settings will be used.)
 
 ### Url
-    POST api/v1/group/<id>/run
+    POST api/v1/groups/<id>/run
 
 ### Request Body
 
