@@ -1,6 +1,6 @@
 # API Documentation Table of Contents
-1. [[General API Notes|API-V2#general-api-notes]]
-1. [[Agencies|API#groups]]
+1. [[General API Notes|API#general-api-notes]]
+1. [[Groups|API#groups]]
 
 # General Api Notes
 
