@@ -40,7 +40,7 @@ If successful, will return a JSON representation of the group and the most recen
      }
 ```
 
-## 1. Run Test for Group
+## 2. Run Test for Group
 
 ### Description
 Kick off another test for the Group. (The group's default test settings will be used.)
