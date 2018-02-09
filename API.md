@@ -40,3 +40,32 @@ If successful, will return a JSON representation of the group and the most recen
      }
 ```
 
+## 1. Run Test for Group
+
+### Description
+Kick off another test for the Group. (The group's default test settings will be used.)
+
+### Url
+    POST api/v1/group/<id>/run
+
+### Request Body
+
+The request body should be empty.
+
+### Response Body
+If successful, will return a JSON representation of the group and the result of the test that was requested.
+
+```
+    {
+        "id":10,
+        "name":"My Baseline Gropu",
+        "comment":"Group of expected results for integration testing.",
+        "compare_type":"baseline",
+        "latest_test":
+            {
+                "id":325,
+                "percent_matched":1.0
+            }
+     }
+```
+
