@@ -53,7 +53,7 @@ Kick off another test for the Group. (The group's default test settings will be 
 The request body should be empty.
 
 ### Response Body
-If successful, will return a JSON representation of the group and the result of the test that was requested.
+If successful, will return a JSON representation of the group and the result of the test that was requested. The most important attribute is the ```percent_matched```.  A percent matched of 1 means that all results matched their expected responses.
 
 ```
     {
