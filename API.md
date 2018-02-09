@@ -14,7 +14,7 @@
 ## 1. View Group
 
 ### Description
-View group details and the details of the last test from the group.
+View group details and the details of the latest test from the group.
 
 ### Url
     GET api/v1/group/<id>
@@ -24,18 +24,19 @@ View group details and the details of the last test from the group.
 The request body should be empty.
 
 ### Response Body
-If successful, will return a success message and a session hash with authentication token. For example:
+If successful, will return a JSON representation of the group and the most recent test run from that group.
 
 ```
-{
-    "status": "success",
-    "data": {
-        "message": "User Signed Up Successfully",
-        "session": {
-            "email": "test_user_10@camsys.com",
-            "authentication_token": "AuEBdhuvC4VxPDFDnSp2"
-        }
-    }
-}
+    {
+        "id":10,
+        "name":"My Baseline Gropu",
+        "comment":"Group of expected results for integration testing.",
+        "compare_type":"baseline",
+        "latest_test":
+            {
+                "id":324,
+                "percent_matched":1.0
+            }
+     }
 ```
 
